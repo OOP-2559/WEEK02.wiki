@@ -1,4 +1,5 @@
 #Visual Studio
+![](https://github.com/OOP-2559/WEEK02/blob/master/imgs/VisualStudio.JPG)
 - Visual Studio is an `I`ntegrated `D`evelopment `E`nvironment (IDE)
 - Development tool that helps us to: **&nbsp;**
   - Write code
@@ -22,7 +23,7 @@
 `2.` Choose C# console application
 
 `3.` Choose project directory and name
-
+![](https://github.com/OOP-2559/WEEK02/blob/master/imgs/firstProgram.JPG)
 - Visual Studio creates some source code for you
 <div class="fragment balloon" style="top:50%; left:3.53%">Namespace not required</div>
 <div class="fragment balloon" style="top:60%; left:35%">Class name should be changed</div>
