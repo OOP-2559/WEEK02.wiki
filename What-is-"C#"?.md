@@ -1,21 +1,28 @@
 #"C#" คืออะไร?
 # What is "C#"?
-- A programming language
-  - A syntax that allow to give instructions to the computer
-- C# features:
-  - Cutting edge language
-  - Extremely powerful
-  - Easy to learn
-  - Easy to read and understand
+- เป็นภาษาโปรแกรม
+  - มีแบบแผนในการโปรแกรมคล้ายภาษาซีและจาวา
+  - เป็นภาษาสารพัดประโยชน์
+ - C# features:
+  - ทันสมัย
+  - มีความสามารถสูง
+  - เรียนรู้ง่าย
+  - อ่านโค้ดง่าย ทำความเข้าใจง่าย
   - Object-oriented
 
-# What You Need to Program?
-- Knowledge of a programming language
+# ต้องมีความรู้พื้นฐานอะไรบ้าง?
+- ความรู้เบื้องต้นในภาษาโปรแกรมต่างๆ
   - **C#**, **Javascript**, **C++**, **Java**, **Python**, etc
-- Task to solve
-- Development environment, compilers, SDK
-  - For **C#** - **VisualStudio**, **.NET Framework SDK**
-- Set of useful standard classes
+- คิดและแก้ปัญหาเป็น
+- เครื่องมือในการพัฒนา
+  -  **C#** - **VisualStudio**, **.NET Framework SDK**
+- standard classes พื้นฐาน
   - **Microsoft .NET Framework FCL**
-- Help documentation
+- เอกสารคู่มือ ความช่วยเหลือเมื่อเกิดปัญหา
   - **MSDN Library**
+
+
+
+# References
+ 
+[https://github.com/TelerikAcademy/CSharp-Part-1/blob/master/Topics/01.%20Introduction-to-Programming/slides/README.md](https://github.com/TelerikAcademy/CSharp-Part-1/blob/master/Topics/01.%20Introduction-to-Programming/slides/README.md)
