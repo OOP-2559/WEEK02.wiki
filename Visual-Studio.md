@@ -1,33 +1,34 @@
 #Visual Studio
 ![](https://github.com/OOP-2559/WEEK02/blob/master/imgs/VisualStudio.JPG)
-- Visual Studio is an `I`ntegrated `D`evelopment `E`nvironment (IDE)
-- Development tool that helps us to: **&nbsp;**
-  - Write code
-  - Design user interface
-  - Compile code
+- Visual Studio มีลักษณะเป็น `I`ntegrated `D`evelopment `E`nvironment (IDE)
+- เป็นเครื่องมือพัฒนาที่คอยช่วยในเรื่องต่อไปนี้: **&nbsp;**
+  - เขียนโปรแกรม
+  - ออกแบบ user interface
+  - คอมไพล์โปรแกรม
   - Execute / test / debug applications
-  - Browse the help
-  - Manage project's files
+  - เรียกความช่วยเหลือ
+  - จัดการไฟล์ต่างๆ ใน project
 
-# Benefits of Visual Studio
-- Single tool for:
-  - Writing code in many languages (C#, VB, …)
-  - Using different technologies (Web, WPF, …)
-  - For different platforms (.NET CF, Silverlight, …)
-- Full integration of most development activities (coding, compiling, testing, debugging, deployment, version control, ...)
-- Very easy to use!
+# ข้อดีของ Visual Studio
+- เครื่องมือที่่ครบครัน สำหรับ:
+  - เขียนโปรแกรมในภาษาต่างๆ (C#, VB, …)
+  - ใช้ได้กับเทคโนโลยีที่หลากหลาย (Web, WPF, …)
+  - ใช้ได้กับ platforms ที่หลากหลาย(.NET CF, Silverlight, …)
+- รองรับการพัฒนาในทุกมิติ (coding, compiling, testing, debugging, deployment, version control, ...)
+- ใช้งานง่าย!
 
-# Creating New Console Application
-`1.` File &rarr; New &rarr; Project ...
+# การสร้าง Console Application
+`1.` ใน Visual studio เลือกเมนู File &rarr; New &rarr; Project ...
 
-`2.` Choose C# console application
+`2.` เลือก C# console application
 
-`3.` Choose project directory and name
+`3.` เลือก project directory และตั้งชื่อ 
+
 ![](https://github.com/OOP-2559/WEEK02/blob/master/imgs/firstProgram.JPG)
-- Visual Studio creates some source code for you
-<div class="fragment balloon" style="top:50%; left:3.53%">Namespace not required</div>
-<div class="fragment balloon" style="top:60%; left:35%">Class name should be changed</div>
-<div class="fragment balloon" style="top:43.72%; left:48.48%">Some usings are not required</div>
+- Visual Studio จะเขียน source code บางส่วนมาให้ พร้อมรันได้ทันที แต่... 
+  - Namespace อาจไม่จำเป็น
+  - อาจต้องเปลี่ยนขื่อคลาส (ที่เขียนมาให้คือ Program)
+  - ประโยค usings ที่จำเป็นมีเพียง using System;
 
 # Compiling Source Code
 - The process of **compiling** includes:
