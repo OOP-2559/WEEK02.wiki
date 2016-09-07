@@ -30,40 +30,40 @@
   - อาจต้องเปลี่ยนขื่อคลาส (ที่เขียนมาให้คือ Program)
   - ประโยค usings ที่จำเป็นมีเพียง using System;
 
-# Compiling Source Code
-- The process of **compiling** includes:
+# การ Compile โปรแกรม
+- กระบวนการ **compiling** ประกอบด้วย:
   - Syntactic checks
   - Type safety checks
-  - Translation of the source code to lower level language (MSIL)
-  - Creating of executable files (assemblies)
-- You can start compilation by
-  - Using **Build->Build Solution/Project**
-  - Pressing **[F6]** or **[Shift+Ctrl+B]**
+  - การแปลไปเป็นภาษาระดับต่ำกว่า แต่ยังไม่ใช่ภาษาเครื่อง(MSIL)
+  - สร้างไฟล์ที่ทำงานได้ (assemblies)
+-  การคอมไพล์ทำได้โดย
+  - ใช้เมนู **Build->Build Solution/Project**
+  - กด **[F6]** หรือ **[Shift+Ctrl+B]**
 
 
-# Running Programs
-- The process of **running** application includes:
-  - Compiling (if project not compiled)
-  - Starting the application
-- You can run application by:
-  - Using **Debug->Start** menu
-  - By pressing **[F5]** or **[Ctrl+F5]**
-  - _Note_: Not all types of projects are startable!
+# การรันโปรแกรม
+- กระบวนการ **รันโปรแกรม** ประกอบด้วย:
+  - คอมไพล์  (ถ้ายังไม่ได้ทำ)
+  - เรียกโปรแกรมขึ้นมาทำงาน
+- วิธีการรันโปรแกรม:
+  - เลือกเมนู **Debug->Start** 
+  - กด **[F5]** หรือ **[Ctrl+F5]**
+  - _หมายเหตุ_: โปรแกรมบางชนิด ไม่สามารถรันได้ด้วยตัวเอง
 
-# Debugging The Code
-- The process of **debugging** application includes:
-  - Spotting an error
-  - Finding the lines of code that cause the error
-  - Fixing the code
-  - Testing to check if the error is gone and no errors are introduced
-- Iterative and continuous process
+# การดีบัดโปรแกรม
+- กระบวนการ **debugging** โปรแกรมประกอบด้วย:
+  - ค้นหาอาการที่ผิด
+  - หาบรรทัดที่ผิด
+  - แก้ที่ผิด
+  - ทดสอบว่าการแก้ที่ผิดสำเร็จ และรันโปรแกรมได้โดยไม่ผิดอีก 
+- เป็นกระบวนการที่อาจต้องทำซ้ำๆ หลายครั้ง
 
-# Debugging in Visual Studio
-- Visual Studio has built-in debugger
-- It provides:
+# การดีบักใน Visual Studio
+- Visual Studio มี debugger ในตัว
+- ประกอบด้วย:
   - Breakpoints
-  - Ability to trace the code execution
-  - Ability to inspect variables at runtime
+  - ความสามารถในการติดตามเส้นทางการทำงานของโปรแกรม
+  - ความสามารถในการประเมินค่าตัวแปรขณะทำงาน
 
-#References
+#อ้างอิง
 https://github.com/engedu/CSharp-Part-1/edit/master/Topics/01.%20Introduction-to-Programming/slides/README.md
