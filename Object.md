@@ -1,12 +1,14 @@
-##  Object
+## ข้อมูลชนิด Object
 
 - The object type:
-  - Is declared by the `object` keyword
-  - Is the base type of all other types
-  - Can hold values of **any type**
+  - กำหนดด้วยคีย์เวิร์ด `object` keyword
+  - เป็นชนิดพื้นฐาน (base) สำหรับข้อมูลชนิดอื่นๆ ทุกชนิด 
+  - **สามารถเก็บข้อมูลชนิดใดก็ได้**
  
+
  
-- _Example_ of an object variable taking different types of data:
+
+- _ตัวอย่าง_ การใช้ object variable เก็บค่าตัวแปรชนิดต่างๆ:
 
 ```cs
 object dataContainer = 5;
