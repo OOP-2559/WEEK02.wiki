@@ -1,11 +1,11 @@
-##  Boolean
-
-- The **Boolean data type**:
-  - Is declared by the `bool` keyword
-  - Has two possible values: `true` and `false`
-  - Is useful in logical expressions
-- The default value is `false`
-- _Example:_ boolean variables with values `true` and `false`:
+- ชนิดข้อมูล **Boolean**:
+  - ประกาศโดยใช้คีย์เวิร์ด `bool`
+  - มีค่าที่เป็นไปได้ 2 กรณีคือ   `true` และ `false`
+  - **ในภาษา C แทน `false` ด้วยค่าศูนย์ และ `true` ด้วยค่าอื่นๆ แต่ใน C# ไม่ได้เป็นอย่างนั้น**
+ 
+  - ใช้กับ logical expressions ต่างๆ 
+- ค่าเริ่มต้นของ bool คือ `false`
+- _ตัวอย่าง:_ ตัวแปรชนิด boolean 
 
 ```cs
 int a = 1;
