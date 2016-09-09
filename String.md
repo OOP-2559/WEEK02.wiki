@@ -1,9 +1,11 @@
-##  String
+##  ข้อมูลชนิดสตริง
 - The **string data type**:
-  - Represents a sequence of characters
-  - Is declared by the `string` keyword
-  - Has a default value `null` (no value)
-- Strings are enclosed in quotes:
+  - ข้อมูลชนิด string เก็บอักขระที่ต่อเนื่องกันเป็นข้อความ
+  - กำหนดโดยคีย์เวิร์ด `string` 
+  - มีค่าเริ่มต้นเป็น `null` (ไม่มีอักขระใดๆ)
+- Strings จะต้องอยู่ภายใต้เครื่องหมายคำพูด:
+
+  
 
 ```cs
 string s = "Microsoft .NET Framework";
