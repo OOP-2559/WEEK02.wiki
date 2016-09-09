@@ -5,7 +5,7 @@
     - `0` – (ชนิด integer)
      - except `0L` – (ชนิด `long`)
 
-Type | size  | Min | Max
+ชนิด | ขนาด  | ค่าต่ำสุด | ค่าสูงสุด
 ---- |---| --- |  ---
 sbyte | signed 8-bit |  -128 | 127 
 byte | unsigned 8-bit  |  0  |  255 
