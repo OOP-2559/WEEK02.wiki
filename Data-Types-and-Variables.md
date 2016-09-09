@@ -16,3 +16,6 @@ Primitive data types (`int`, `short`, `byte`, `long`, `bool`, `string`, `char`),
   - [Literals](Literals)
 - [Nullable Types](Nullable)
 - [Dynamic Types](Dynamic)
+
+#References
+https://github.com/TelerikAcademy/CSharp-Part-1/blob/master/Topics/02.%20Data-Types-and-Variables/slides/README.md
