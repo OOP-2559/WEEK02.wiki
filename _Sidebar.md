@@ -1,4 +1,4 @@
-[Data-Types-and-Variables](Data-Types-and-Varia
+[Data-Types-and-Variables](Data-Types-and-Variables)
 
 [Charactor](Charactor)
 
