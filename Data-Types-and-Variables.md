@@ -6,7 +6,7 @@ Primitive data types (`int`, `short`, `byte`, `long`, `bool`, `string`, `char`),
  
 ## Table of Contents
 -  Primitive Data Types 
-  - [Integer](slides/README.md#/integer)
+  - [Integer](Integer)
   - [Floating-Point / Decimal Floating-Point](slides/README.md#/float)
   - [Boolean](slides/README.md#/bool)
   - [Character](slides/README.md#/char)
