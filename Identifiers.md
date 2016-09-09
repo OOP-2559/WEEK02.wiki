@@ -15,44 +15,35 @@
 
 
  
-- _Examples_ of correct identifiers:
-
+- _ตัวอย่าง_ การตั้งชื่อ identifier ที่ถูกต้อง:
 ```cs
-int New = 2; // Here N is capital
-int _2Pac; // This identifiers begins with _
-string поздрав = "Hello"; // Unicode symbols used
+int New = 2; // N เป็นตัวพิมพ์ใหญ่
+int _2Pac; // identifier เริ่มต้นด้วย _
+string поздрав = "Hello"; // สามารถตั้งชื่อเป็นยูนิโค้ดได้
 
-// The following is more appropriate:
+
+// วิธีการตั้งชื่อ identifier ในแบบต่างๆ:
 string greeting = "Hello";
-int n = 100; // Undescriptive
-int numberOfClients = 100; // Descriptive
+int n = 100; // n  ไม่สื่อความหมาย
+int numberOfClients = 100; // numberOfClients สื่อความหมายในตัวเอง
 
 // Overdescriptive identifier:
 int numberOfPrivateClientOfTheFirm = 100;
 ```
 
-- _Examples_ of incorrect identifiers:
+- _ตัวอย่าง _ identifier ที่ไม่ถูกต้อง:
 
 ```cs
-int new;  // new is a keyword
-int 2Pac; // Cannot begin with a digit
+int new;  // เป็นคีย์เวิร์ดในภาษาซีชาร์ป
+int 2Pac; // ไม่สามารถขึ้นต้นด้วยตัวเลข
 ```
 
-
-<!-- section start -->
-
-<!-- attr: { id:'assign', class:'slide-section', showInPresentation: true, hasScriptWrapper: true } -->
-<!-- # <a id="assign"></a>Assigning Values To Variables -->
-
-
-<!-- attr: { showInPresentation: true, hasScriptWrapper: true, style: 'font-size: 0.9em' } -->
-# Assigning Values
-- Assigning of values to variables
-  - Is achieved by the `=` operator
-- The `=` operator has
-  - Variable identifier on the left
-  - Value of the corresponding data type on the right
-  - Could be used in a cascade calling, where assigning is done from right to left
+# การกำหนดค่าให้กับ identifier (ตัวแปร)
+  -สามารถกำหนดได้โดยการใช้เครื่องหมายเท่ากับ `=` 
+- โดยมีข้อกำหนดดังต่อไปนี้ 
+  -  identifier ที่เป็นตัวแปรจะต้องอยู่ด้านซ้ายของเครื่องหมายเท่ากับ 
+  - ค่าที่สอดคล้องกับชนิดข้อมูลจะต้องอยู่ด้านขวาของเครื่องหมายเท่ากับ 
+  - ในการกำหนดค่าโดยเครื่องหมายเท่ากับ สามารถแปลงชนิดข้อมูลกับค่าทางด้านขวาของเครื่องหมายเท่ากับ ก่อนจะนำไปเก็บในตัวแปรที่อยู่ทางด้านซ้ายมือ 
 
 ```cs
 int firstValue = 3;
@@ -64,32 +55,27 @@ firstValue = secondValue = 3; // Avoid this!
 ```
 
 
-<!-- attr: { showInPresentation: true, hasScriptWrapper: true, style: 'font-size: 0.8em' } -->
-# Initializing Variables
+# การกำหนดค่าเริ่มต้นให้กับตัวแปร  
 
-- Initializing
-  - Is assigning of initial value
-  - Must be done before the variable is used!
-  - By using the `new` keyword
+- การกำหนดค่าเริ่มต้น(Initializing)
+  - คือการที่เรานำค่าตัวเลขหรือข้อความหรือค่าใดๆ กำหนดให้กับตัวแปร (ที่อยู่ทางด้านซ้ายมือของเครื่องหมายเท่ากับ) ในขณะที่สร้างตัวแปรนั้น
+  - โดยทั่วไปก่อนที่จะใช้กับตัวแปรจะต้องมีการกำหนดค่าเริ่มต้นให้ก่อนเสมอ
+  - ทำได้โดยการใช้ keyword  `new` 
+ 
 
     ```cs
     int num = new int(); // num = 0
     ```
-  - By using a literal expression
+  - โดยการใช้ literal expression
 
     ```cs
     float heightInMeters = 1.74f;
     ```
-  - By referring to an already initialized variable
+  - โดยการอ้างถึงค่าในตัวแปร ที่ได้กำหนดค่าเริ่มต้นไว้แล้ว
 
     ```cs
     string greeting = "Hello World!";
     string message = greeting;
     ```
 
-<!-- attr: { class:'slide-section demo', showInPresentation: true, hasScriptWrapper: true } -->
-<!-- # Assigning and Initializing Variables -->
-## [Demo]()
-<!-- <img class="slide-image" showInPresentation="true"  src="imgs/pic44.png" style="top:40.55%; left: 6%; width:25.65%; z-index:-1; border: 3px solid yellowgreen" /> -->
-<!-- <img class="slide-image" showInPresentation="true"  src="imgs/pic45.png" style="top:40.55%; right: 6%; width:23.80%; z-index:-1; border: 3px solid yellowgreen" /> -->
-
+ 
