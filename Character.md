@@ -1,15 +1,15 @@
-##  Character
-
-- The **character data type**:
-  - Represents symbolic information
-  - Is declared by the `char` keyword
-  - Gives each symbol a corresponding integer code
-  - Has a `'\0'` default value
-  - Takes 16 bits of memory (from `U+0000` to `U+FFFF`)
+- ชนิดข้อมูล **character**:
+  - แทนค่าหรือข้อมูลด้วยตัวอักษร
+  - ประกาศด้วยคีย์เวิร์ด `char` 
+  - แต่ละสัญลักษณ์หรือักษร จะถูกแทนที่ด้วยตัวเลข integer 
+  - **แต่การใช้ตัวอักษร จะทำให้ใช้ง่ายกว่า และไม่ไปซ้ำกับค่าคงที่ ในกรณีที่ใช้ตั้งเป็นชื่อตัวแปร**
+  - ค่าเริ่มต้นคือ `'\0'` 
+  - ใช้หน่วยความจำ 16 bits (จาก `U+0000` ถึง `U+FFFF`) 
+  - สามารถแทนอักษรได้ทุกภาษาทั่วโลก
  
  
 # Characters and Codes
-- _Example_: Symbols have unique Unicode codes:
+- _ตัวอย่าง_: 
 
 ```cs
 char symbol = 'a';
