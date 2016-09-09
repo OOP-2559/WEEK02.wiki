@@ -1,1 +1,1 @@
-Test
+[Data-Types-and-Variables](https://github.com/OOP-2559/WEEK02/wiki/Data-Types-and-Variables)
