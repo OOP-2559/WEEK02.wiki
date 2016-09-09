@@ -1,28 +1,20 @@
-# <a id="identifiers"></a>Identifiers
+# Identifiers
+ - Identifier สามารถประกอบด้วยสิ่งต่อไปนี้
+   - ตัวหนังสือ
+   - ตัวเลข
+   - เครื่องหมาย underscore
+ - identifier จะต้องเริ่มต้นด้วยตัวหนังสือหรือ underscore เท่านั้น
+ - จะต้องไม่ซ้ำกับคีย์เวิร์ดในภาษาซีชาร์ป
 
-- Identifiers may consist of:
-  - Letters (Unicode)
-  - Digits `[0-9]`
-  - Underscore `_`
-- Identifiers
-  - Must begin with either a letter or an underscore
-  - Cannot be a C# keyword
-
-<!-- <img class="slide-image" showInPresentation="true"  src="imgs/pic38.png" style="top:19.39%; left:67.37%; width:30%; z-index:-1; border-radius: 15px" /> -->
-
-
-<!-- attr: { showInPresentation: true } -->
-<!-- # Identifiers -->
-- Identifiers
-  - Should have a descriptive name
-  - It is recommended to use only Latin letters
-  - Should be neither too long nor too short
-- _Note_:
-  - In C# small letters are considered different than the capital letters (case sensitivity)
+ - Identifier ควรเป็นชื่อที่มีความหมาย
+  - การตั้งชื่อที่มีความหมายจะลดภาระในการเขียน comment ใน code ได้เป็นอย่างมาก 
+  - การกำหนด identifier จะต้องไม่สั้นหรือไม่ยาวจนเกินไป
+  - ในภาษาซีชาร์ปถือว่าตัวหนังสือใดๆ เป็น case sensitive 
+   - นั่นคือตัวพิมพ์เล็กและตัวพิมพ์ใหญ่จะถือว่าเป็นอักษรคนละตัวกัน
+   - การตั้งชื่อ identifier ด้วยตัวพิมพ์เล็กและตัวพิมพ์ใหญ่หมายถึงคนละ identifier
 
 
-<!-- attr: { showInPresentation: true, style: 'font-size: 0.9em' } -->
-<!-- # Identifiers – _Examples_ -->
+ 
 - _Examples_ of correct identifiers:
 
 ```cs
