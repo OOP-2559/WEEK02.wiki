@@ -11,12 +11,13 @@
 string s = "Microsoft .NET Framework";
 ```
 
-- Strings can be concatenated
-  - Using the `+` operator
+- String สามารถเชื่อมต่อกันได้
+  - โดยใช้เครื่องหมาย +
 
  
-- _Example:_ Concatenating the two names of a person to obtain his full name:
-  - _Note_: a space is missing between the two names! We have to add it manually
+
+- _ตัวอย่าง:_ การเชื่อมต่อชื่อบุคคล 2 ส่วนเข้าด้วยกันเพื่อให้ได้ชื่อเต็ม:
+  - _หมายเหตุ_: ช่องว่างระหว่างชื่อเราจะต้องเขียนเองโดยการ ข้อเคาะ space bar
 
 ```cs
 string firstName = "Ivan";
