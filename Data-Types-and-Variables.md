@@ -1,6 +1,5 @@
- 
-
-Primitive data types (`int`, `short`, `byte`, `long`, `bool`, `string`, `char`), creating and using variables
+ ชนิดข้อมูลพื้นฐาน เช่น`int`, `short`, `byte`, `long`, `bool`, `string`, `char`
+มีไว้สำหรับสร้างและใช้งานตัวแปร
 
 ## Table of Contents
 -  Primitive Data Types 
